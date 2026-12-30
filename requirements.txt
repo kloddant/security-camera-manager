@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pywebview
+boto3
+watchdog
+python-multipart
+bcrypt
+pyotp
+python-jose[cryptography]
+passlib[bcrypt]
+fido2
+opencv-python
+ffmpeg-python
+typeguard
+pyinstaller
+pystray
+Pillow

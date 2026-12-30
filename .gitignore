@@ -1,0 +1,10 @@
+.*
+!.gitignore
+__pycache__
+build
+build/*
+dist
+dist/*
+.pyc
+.pyd
+!.gitattributes
