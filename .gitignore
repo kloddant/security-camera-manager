@@ -8,3 +8,5 @@ dist/*
 .pyc
 .pyd
 !.gitattributes
+bin/*
+!bin/*.md

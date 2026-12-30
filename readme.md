@@ -88,6 +88,17 @@ By default, the server binds to `127.0.0.1` for security. To access the dashboar
 - `camera.py`: Hardware abstraction for local and network cameras.
 - `assets/`: Frontend React components and static files.
 
+### 🎥 FFmpeg Binary Setup
+The application requires FFmpeg binaries to handle video recording. To keep the repository lightweight, these binaries are not included in the Git repo. You must provide them manually before running the app or building the executable.
+1. Create a `bin/` folder in the project root.
+2. Download the FFmpeg executable for your target operating system (e.g., from [ffmpeg.org](https://ffmpeg.org/download.html)).
+3. Rename the downloaded binary to the following exact name based on the OS:
+   - **Windows:** `ffmpeg_win.exe`
+   - **macOS:** `ffmpeg_mac`
+   - **Linux:** `ffmpeg_linux`
+4. Place the renamed binary into the `bin/` folder.
+*Note: If you are building a cross-platform executable, include all three binaries in the `bin/` folder.*
+
 ### 📦 Building the Executable
 
 To package the application into a standalone executable, use **PyInstaller**. The project uses a `.spec` file to ensure that complex dependencies (like OpenCV and FIDO2) and the bundled FFmpeg binaries are correctly included.
