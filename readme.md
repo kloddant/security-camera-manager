@@ -1,6 +1,6 @@
 # Security Camera Manager 🛡️☁️
 
-**Security Camera Manager** is a professional-grade, local-first video management system (VMS) that provides automated, off-site redundancy for IP security cameras. It allows users to record footage locally and optionally stream encrypted video chunks to a private AWS S3 bucket for secure, off-site backup.
+**Security Camera Manager** is a local-first video management system (VMS) designed to turn any camera into a security tool. Whether you want to build a comprehensive home security network using IP-based cameras or simply use a computer webcam to protect your room and hardware while you're away, this system provides a professional-grade solution for recording and monitoring. It allows you to record footage locally, view your cameras remotely while you're away, and optionally stream encrypted video chunks to a private AWS S3 bucket for secure, off-site backup.
 
 ---
 
